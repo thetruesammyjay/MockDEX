@@ -1,0 +1,20 @@
+{
+  "name": "MockDEX - Solana Perpetual Trading",
+  "short_name": "MockDEX",
+  "description": "AI-powered perpetual trading platform for prediction markets on Solana",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#10141f",
+  "theme_color": "#10141f",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["finance", "productivity"],
+  "screenshots": []
+}
