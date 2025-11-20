@@ -214,18 +214,18 @@ npm install
 - Ensure Recharts is properly installed
 - Verify data format matches expected structure
 
-## 📄 License
+##  License
 
 MIT License - feel free to use this project for your hackathon or commercial application.
 
-## 🤝 Contributing
+## Contributing
 
 Contributions welcome! Please open an issue or submit a PR.
 
-## 📞 Support
+##  Support
 
 For questions or issues, please open a GitHub issue or contact the development team.
 
 ---
 
-Built with ❤️ for the Solana ecosystem
+Built by sammyjayisthename.
